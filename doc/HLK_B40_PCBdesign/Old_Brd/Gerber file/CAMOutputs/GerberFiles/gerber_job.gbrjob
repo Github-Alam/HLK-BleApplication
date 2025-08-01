@@ -1,0 +1,24 @@
+{
+    "Header": {
+        "Comment": "All values are metric (mm)",
+        "CreationDate": "2021-12-21T09:31:32Z",
+        "GenerationSoftware": {
+            "Application": "EAGLE",
+            "Vendor": "Autodesk",
+            "Version": "9.5.2"
+        },
+        "Part": "Single"
+    },
+    "Overall": {
+        "BoardThickness": 1.57,
+        "LayerNumber": 2,
+        "Name": {
+            "ProjectId": "HLK_B40 Bluetooth module"
+        },
+        "Owner": "ICT Lab <ictlabts@gmail.com>",
+        "Size": {
+            "X": 45,
+            "Y": 45
+        }
+    }
+}
